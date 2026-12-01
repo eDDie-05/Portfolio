@@ -236,7 +236,7 @@
 
   /* ---- Typing effect in the hero ---- */
   function startTyping(el) {
-    var words = ['Computer Science student', 'Software developer', 'Cybersecurity enthusiast'];
+    var words = ['Software developer', 'AI and machine learning learner', 'Security systems professional'];
     var wi = 0, ci = 0, deleting = false, timer = 0;
     function tick() {
       var word = words[wi];
